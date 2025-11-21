@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kanban Board - Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1 id="boardHeader"></h1>
+    </header>
+    <main>
+        <div id="boardContainer">
+            <div id="lane1" class="lane">
+                <div class="todoHeader">
+                <h2>To Do:</h2>
+                <button>+</button>
+                </div>
+                <div class="card" draggable="true">
+                    <h3>Sample Task</h3>
+                </div>
+            </div>
+            <div id="lane2" class="lane">
+                <h2>Doing:</h2>
+            </div>
+            <div id="lane3" class="lane">
+                <h2>Done:</h2>
+            </div>
+        </div>
+    </main>
+    <script src="board.js"></script>
+</body>
+</html>
